@@ -1,3 +1,3 @@
 Welcome to the kpz wiki!
 
-Foo?
+## Foo?
