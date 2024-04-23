@@ -1,1 +1,0 @@
-It's important to have a process to make decisions and capture this process to understand why certain decisions were made. You can only revisit decisions effectively and rethink them without always starting at square one.
